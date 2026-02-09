@@ -1,0 +1,729 @@
+{
+  "categories": [
+    {
+      "id": "cat_legumes",
+      "name": "Légumes",
+      "icon": "eco",
+      "order": 1
+    },
+    {
+      "id": "cat_fruits",
+      "name": "Fruits",
+      "icon": "apple",
+      "order": 2
+    },
+    {
+      "id": "cat_cereales",
+      "name": "Céréales",
+      "icon": "grain",
+      "order": 3
+    },
+    {
+      "id": "cat_viandes",
+      "name": "Viandes & Poissons",
+      "icon": "food_bank",
+      "order": 4
+    },
+    {
+      "id": "cat_boissons",
+      "name": "Boissons",
+      "icon": "local_drink",
+      "order": 5
+    },
+    {
+      "id": "cat_laitiers",
+      "name": "Produits laitiers",
+      "icon": "local_cafe",
+      "order": 6
+    },
+    {
+      "id": "cat_epices",
+      "name": "Épices & Condiments",
+      "icon": "restaurant",
+      "order": 7
+    },
+    {
+      "id": "cat_autres",
+      "name": "Autres",
+      "icon": "shopping_basket",
+      "order": 8
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_tomate",
+      "name": "Tomates",
+      "category": "Légumes",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1546470427-227ccb1e1e8d?w=400"
+    },
+    {
+      "id": "prod_oignon",
+      "name": "Oignons",
+      "category": "Légumes",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?w=400"
+    },
+    {
+      "id": "prod_gombo",
+      "name": "Gombo",
+      "category": "Légumes",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1599809275671-b5942cabc7a2?w=400"
+    },
+    {
+      "id": "prod_aubergine",
+      "name": "Aubergines",
+      "category": "Légumes",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1617478755490-e21232a5eeaf?w=400"
+    },
+    {
+      "id": "prod_piment",
+      "name": "Piments",
+      "category": "Légumes",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1525607551316-4a8e16d1f9ba?w=400"
+    },
+    {
+      "id": "prod_carotte",
+      "name": "Carottes",
+      "category": "Légumes",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=400"
+    },
+    {
+      "id": "prod_chou",
+      "name": "Chou",
+      "category": "Légumes",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1594282539524-5eaa6c9968f8?w=400"
+    },
+    {
+      "id": "prod_haricot_vert",
+      "name": "Haricots verts",
+      "category": "Légumes",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1599493758267-c6c884c7071f?w=400"
+    },
+    {
+      "id": "prod_mangue",
+      "name": "Mangues",
+      "category": "Fruits",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1553279768-865429fa0078?w=400"
+    },
+    {
+      "id": "prod_orange",
+      "name": "Oranges",
+      "category": "Fruits",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1580052614034-c55d20bfee3b?w=400"
+    },
+    {
+      "id": "prod_banane",
+      "name": "Bananes",
+      "category": "Fruits",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=400"
+    },
+    {
+      "id": "prod_pasteque",
+      "name": "Pastèques",
+      "category": "Fruits",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1587049352846-4a222e784254?w=400"
+    },
+    {
+      "id": "prod_papaye",
+      "name": "Papayes",
+      "category": "Fruits",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1617112848923-cc2234396a8d?w=400"
+    },
+    {
+      "id": "prod_ananas",
+      "name": "Ananas",
+      "category": "Fruits",
+      "unit": "pièce",
+      "imageUrl": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=400"
+    },
+    {
+      "id": "prod_citron",
+      "name": "Citrons",
+      "category": "Fruits",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1590502593747-42a996133562?w=400"
+    },
+    {
+      "id": "prod_avocat",
+      "name": "Avocats",
+      "category": "Fruits",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?w=400"
+    },
+    {
+      "id": "prod_riz",
+      "name": "Riz",
+      "category": "Céréales",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400"
+    },
+    {
+      "id": "prod_mil",
+      "name": "Mil",
+      "category": "Céréales",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=400"
+    },
+    {
+      "id": "prod_mais",
+      "name": "Maïs",
+      "category": "Céréales",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1551754655-cd27e38d2076?w=400"
+    },
+    {
+      "id": "prod_sorgho",
+      "name": "Sorgho",
+      "category": "Céréales",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=400"
+    },
+    {
+      "id": "prod_fonio",
+      "name": "Fonio",
+      "category": "Céréales",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400"
+    },
+    {
+      "id": "prod_haricot_sec",
+      "name": "Haricots secs",
+      "category": "Céréales",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1589364604917-fa10693f8c1e?w=400"
+    },
+    {
+      "id": "prod_arachide",
+      "name": "Arachides",
+      "category": "Céréales",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1587735243615-c03f25aaff15?w=400"
+    },
+    {
+      "id": "prod_niebe",
+      "name": "Niébé",
+      "category": "Céréales",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1589364604917-fa10693f8c1e?w=400"
+    },
+    {
+      "id": "prod_poulet",
+      "name": "Poulet entier",
+      "category": "Viandes & Poissons",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?w=400"
+    },
+    {
+      "id": "prod_poulet_cuisse",
+      "name": "Cuisses de poulet",
+      "category": "Viandes & Poissons",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1604503468506-a8da13d82791?w=400"
+    },
+    {
+      "id": "prod_boeuf",
+      "name": "Viande de bœuf",
+      "category": "Viandes & Poissons",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1603048588665-791ca8aea617?w=400"
+    },
+    {
+      "id": "prod_mouton",
+      "name": "Viande de mouton",
+      "category": "Viandes & Poissons",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1603048588665-791ca8aea617?w=400"
+    },
+    {
+      "id": "prod_poisson_frais",
+      "name": "Poisson frais (Carpe)",
+      "category": "Viandes & Poissons",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1544943910-4c1dc44aab44?w=400"
+    },
+    {
+      "id": "prod_poisson_fume",
+      "name": "Poisson fumé",
+      "category": "Viandes & Poissons",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1544943910-4c1dc44aab44?w=400"
+    },
+    {
+      "id": "prod_tilapia",
+      "name": "Tilapia",
+      "category": "Viandes & Poissons",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1544943910-4c1dc44aab44?w=400"
+    },
+    {
+      "id": "prod_oeuf",
+      "name": "Œufs",
+      "category": "Viandes & Poissons",
+      "unit": "pièce",
+      "imageUrl": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?w=400"
+    },
+    {
+      "id": "prod_eau",
+      "name": "Eau minérale (1.5L)",
+      "category": "Boissons",
+      "unit": "bouteille",
+      "imageUrl": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=400"
+    },
+    {
+      "id": "prod_jus_orange",
+      "name": "Jus d'orange",
+      "category": "Boissons",
+      "unit": "L",
+      "imageUrl": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=400"
+    },
+    {
+      "id": "prod_bissap",
+      "name": "Bissap",
+      "category": "Boissons",
+      "unit": "L",
+      "imageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400"
+    },
+    {
+      "id": "prod_zoomkoom",
+      "name": "Zoom-koom",
+      "category": "Boissons",
+      "unit": "L",
+      "imageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400"
+    },
+    {
+      "id": "prod_soda",
+      "name": "Soda (33cl)",
+      "category": "Boissons",
+      "unit": "bouteille",
+      "imageUrl": "https://images.unsplash.com/photo-1629203851122-3726ecdf080e?w=400"
+    },
+    {
+      "id": "prod_biere",
+      "name": "Bière locale (65cl)",
+      "category": "Boissons",
+      "unit": "bouteille",
+      "imageUrl": "https://images.unsplash.com/photo-1535958636474-b021ee887b13?w=400"
+    },
+    {
+      "id": "prod_lait_poudre",
+      "name": "Lait en poudre",
+      "category": "Produits laitiers",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1563636619-e9143da7973b?w=400"
+    },
+    {
+      "id": "prod_lait_frais",
+      "name": "Lait frais",
+      "category": "Produits laitiers",
+      "unit": "L",
+      "imageUrl": "https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400"
+    },
+    {
+      "id": "prod_yaourt",
+      "name": "Yaourt nature",
+      "category": "Produits laitiers",
+      "unit": "L",
+      "imageUrl": "https://images.unsplash.com/photo-1571212515416-fca31c6c3b8e?w=400"
+    },
+    {
+      "id": "prod_fromage",
+      "name": "Fromage Wagashi",
+      "category": "Produits laitiers",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=400"
+    },
+    {
+      "id": "prod_beurre",
+      "name": "Beurre de karité",
+      "category": "Produits laitiers",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?w=400"
+    },
+    {
+      "id": "prod_sel",
+      "name": "Sel",
+      "category": "Épices & Condiments",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1599909533308-e8cf0b7da1f4?w=400"
+    },
+    {
+      "id": "prod_poivre",
+      "name": "Poivre noir",
+      "category": "Épices & Condiments",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1596040033229-a0b78e44c3f7?w=400"
+    },
+    {
+      "id": "prod_soumbala",
+      "name": "Soumbala",
+      "category": "Épices & Condiments",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1596040033229-a0b78e44c3f7?w=400"
+    },
+    {
+      "id": "prod_cube_maggi",
+      "name": "Cube Maggi",
+      "category": "Épices & Condiments",
+      "unit": "boîte",
+      "imageUrl": "https://images.unsplash.com/photo-1596040033229-a0b78e44c3f7?w=400"
+    },
+    {
+      "id": "prod_curry",
+      "name": "Curry",
+      "category": "Épices & Condiments",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1599909533308-e8cf0b7da1f4?w=400"
+    },
+    {
+      "id": "prod_gingembre",
+      "name": "Gingembre",
+      "category": "Épices & Condiments",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1599909533308-e8cf0b7da1f4?w=400"
+    },
+    {
+      "id": "prod_huile",
+      "name": "Huile végétale",
+      "category": "Autres",
+      "unit": "L",
+      "imageUrl": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=400"
+    },
+    {
+      "id": "prod_sucre",
+      "name": "Sucre",
+      "category": "Autres",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1587735243615-c03f25aaff15?w=400"
+    },
+    {
+      "id": "prod_farine",
+      "name": "Farine de blé",
+      "category": "Autres",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1628126235206-5260b9ea6441?w=400"
+    },
+    {
+      "id": "prod_savon",
+      "name": "Savon",
+      "category": "Autres",
+      "unit": "pièce",
+      "imageUrl": "https://images.unsplash.com/photo-1610768764270-790fbec18178?w=400"
+    },
+    {
+      "id": "prod_pain",
+      "name": "Pain (baguette)",
+      "category": "Autres",
+      "unit": "pièce",
+      "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400"
+    },
+    {
+      "id": "prod_cafe",
+      "name": "Café moulu",
+      "category": "Autres",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=400"
+    },
+    {
+      "id": "prod_the",
+      "name": "Thé",
+      "category": "Autres",
+      "unit": "boîte",
+      "imageUrl": "https://images.unsplash.com/photo-1597318732655-8c85b8d36bac?w=400"
+    },
+    {
+      "id": "prod_pate_arachide",
+      "name": "Pâte d'arachide",
+      "category": "Autres",
+      "unit": "kg",
+      "imageUrl": "https://images.unsplash.com/photo-1587735243615-c03f25aaff15?w=400"
+    },
+    {
+      "id": "prod_tomate_conserve",
+      "name": "Concentré de tomate",
+      "category": "Autres",
+      "unit": "boîte",
+      "imageUrl": "https://images.unsplash.com/photo-1546470427-227ccb1e1e8d?w=400"
+    },
+    {
+      "id": "prod_sardine",
+      "name": "Sardines en boîte",
+      "category": "Autres",
+      "unit": "boîte",
+      "imageUrl": "https://images.unsplash.com/photo-1544943910-4c1dc44aab44?w=400"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "supp_001",
+      "businessName": "Marché Rood-Woko",
+      "description": "Fruits et légumes frais du marché central",
+      "phone": "+226 70 12 34 56",
+      "location": {
+        "latitude": 12.3714,
+        "longitude": -1.5197,
+        "address": "Secteur 4, Avenue Kwamé N'Krumah, Ouagadougou"
+      },
+      "hasDelivery": true,
+      "verified": true
+    },
+    {
+      "id": "supp_002",
+      "businessName": "Chez Mamadou",
+      "description": "Céréales et légumineuses en gros",
+      "phone": "+226 70 23 45 67",
+      "location": {
+        "latitude": 12.3688,
+        "longitude": -1.5267,
+        "address": "Secteur 12, Rue 12.15, Ouagadougou"
+      },
+      "hasDelivery": false,
+      "verified": true
+    },
+    {
+      "id": "supp_003",
+      "businessName": "Boucherie Moderne",
+      "description": "Viandes fraîches et volailles",
+      "phone": "+226 70 34 56 78",
+      "location": {
+        "latitude": 12.3656,
+        "longitude": -1.5342,
+        "address": "Secteur 15, Avenue Charles de Gaulle, Ouagadougou"
+      },
+      "hasDelivery": true,
+      "verified": true
+    },
+    {
+      "id": "supp_004",
+      "businessName": "Poissonnerie du Barrage",
+      "description": "Poissons frais et fumés",
+      "phone": "+226 70 45 67 89",
+      "location": {
+        "latitude": 12.3823,
+        "longitude": -1.4932,
+        "address": "Secteur 8, près du Barrage N°1, Ouagadougou"
+      },
+      "hasDelivery": false,
+      "verified": false
+    },
+    {
+      "id": "supp_005",
+      "businessName": "Supermarché Marina",
+      "description": "Produits alimentaires et boissons",
+      "phone": "+226 70 56 78 90",
+      "location": {
+        "latitude": 12.3592,
+        "longitude": -1.5312,
+        "address": "Secteur 10, Avenue Yennenga, Ouagadougou"
+      },
+      "hasDelivery": true,
+      "verified": true
+    },
+    {
+      "id": "supp_006",
+      "businessName": "Laiterie Faso",
+      "description": "Produits laitiers locaux",
+      "phone": "+226 70 67 89 01",
+      "location": {
+        "latitude": 12.3745,
+        "longitude": -1.5089,
+        "address": "Secteur 6, Rue 6.32, Ouagadougou"
+      },
+      "hasDelivery": true,
+      "verified": true
+    },
+    {
+      "id": "supp_007",
+      "businessName": "Épicerie Sanmatenga",
+      "description": "Épices et condiments traditionnels",
+      "phone": "+226 70 78 90 12",
+      "location": {
+        "latitude": 12.3678,
+        "longitude": -1.5423,
+        "address": "Secteur 17, Marché Sanmatenga, Ouagadougou"
+      },
+      "hasDelivery": false,
+      "verified": false
+    },
+    {
+      "id": "supp_008",
+      "businessName": "Fruits d'Or",
+      "description": "Fruits tropicaux de saison",
+      "phone": "+226 70 89 01 23",
+      "location": {
+        "latitude": 12.3801,
+        "longitude": -1.5156,
+        "address": "Secteur 2, Avenue de la Résistance, Ouagadougou"
+      },
+      "hasDelivery": true,
+      "verified": true
+    },
+    {
+      "id": "supp_009",
+      "businessName": "Chez Awa",
+      "description": "Légumes bio du Burkina",
+      "phone": "+226 70 90 12 34",
+      "location": {
+        "latitude": 12.3534,
+        "longitude": -1.5278,
+        "address": "Secteur 13, Rue 13.45, Ouagadougou"
+      },
+      "hasDelivery": false,
+      "verified": false
+    },
+    {
+      "id": "supp_010",
+      "businessName": "Volaille Express",
+      "description": "Poulets de chair et œufs frais",
+      "phone": "+226 71 01 23 45",
+      "location": {
+        "latitude": 12.3623,
+        "longitude": -1.5189,
+        "address": "Secteur 11, Boulevard Mouammar Kadhafi, Ouagadougou"
+      },
+      "hasDelivery": true,
+      "verified": true
+    },
+    {
+      "id": "supp_011",
+      "businessName": "Boissons Faso",
+      "description": "Boissons locales et importées",
+      "phone": "+226 71 12 34 56",
+      "location": {
+        "latitude": 12.3712,
+        "longitude": -1.5298,
+        "address": "Secteur 5, Avenue de la Nation, Ouagadougou"
+      },
+      "hasDelivery": true,
+      "verified": true
+    },
+    {
+      "id": "supp_012",
+      "businessName": "Marché Dapoya",
+      "description": "Produits frais et céréales",
+      "phone": "+226 71 23 45 67",
+      "location": {
+        "latitude": 12.3589,
+        "longitude": -1.5401,
+        "address": "Secteur 16, Dapoya, Ouagadougou"
+      },
+      "hasDelivery": false,
+      "verified": false
+    },
+    {
+      "id": "supp_013",
+      "businessName": "Boulangerie du Coin",
+      "description": "Pain frais tous les jours",
+      "phone": "+226 71 34 56 78",
+      "location": {
+        "latitude": 12.3767,
+        "longitude": -1.5223,
+        "address": "Secteur 3, Rue 3.21, Ouagadougou"
+      },
+      "hasDelivery": true,
+      "verified": true
+    },
+    {
+      "id": "supp_014",
+      "businessName": "Grains & Céréales",
+      "description": "Riz, mil, maïs en gros et détail",
+      "phone": "+226 71 45 67 89",
+      "location": {
+        "latitude": 12.3645,
+        "longitude": -1.5334,
+        "address": "Secteur 14, Avenue de l'Indépendance, Ouagadougou"
+      },
+      "hasDelivery": false,
+      "verified": true
+    },
+    {
+      "id": "supp_015",
+      "businessName": "Boucherie Zongo",
+      "description": "Viandes halal et fraîches",
+      "phone": "+226 71 56 78 90",
+      "location": {
+        "latitude": 12.3698,
+        "longitude": -1.5112,
+        "address": "Secteur 7, Zone industrielle, Ouagadougou"
+      },
+      "hasDelivery": true,
+      "verified": true
+    },
+    {
+      "id": "supp_016",
+      "businessName": "Épicerie Paspanga",
+      "description": "Produits d'épicerie générale",
+      "phone": "+226 71 67 89 01",
+      "location": {
+        "latitude": 12.3556,
+        "longitude": -1.5456,
+        "address": "Secteur 18, Paspanga, Ouagadougou"
+      },
+      "hasDelivery": false,
+      "verified": false
+    },
+    {
+      "id": "supp_017",
+      "businessName": "Fruits du Sahel",
+      "description": "Mangues, oranges et agrumes",
+      "phone": "+226 71 78 90 12",
+      "location": {
+        "latitude": 12.3834,
+        "longitude": -1.5067,
+        "address": "Secteur 1, Route de Kaya, Ouagadougou"
+      },
+      "hasDelivery": true,
+      "verified": true
+    },
+    {
+      "id": "supp_018",
+      "businessName": "Marché Bio",
+      "description": "Produits biologiques certifiés",
+      "phone": "+226 71 89 01 23",
+      "location": {
+        "latitude": 12.3512,
+        "longitude": -1.5367,
+        "address": "Secteur 19, Rue 19.02, Ouagadougou"
+      },
+      "hasDelivery": true,
+      "verified": false
+    },
+    {
+      "id": "supp_019",
+      "businessName": "Ferme Wend Panga",
+      "description": "Œufs et volailles de ferme",
+      "phone": "+226 71 90 12 34",
+      "location": {
+        "latitude": 12.3789,
+        "longitude": -1.5189,
+        "address": "Secteur 9, Route de Bobo, Ouagadougou"
+      },
+      "hasDelivery": false,
+      "verified": true
+    },
+    {
+      "id": "supp_020",
+      "businessName": "Magasin Général",
+      "description": "Tous produits alimentaires",
+      "phone": "+226 72 01 23 45",
+      "location": {
+        "latitude": 12.3601,
+        "longitude": -1.5245,
+        "address": "Secteur 20, Avenue Thomas Sankara, Ouagadougou"
+      },
+      "hasDelivery": true,
+      "verified": true
+    }
+  ]
+}

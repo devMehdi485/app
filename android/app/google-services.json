@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "839787724693",
+    "project_id": "comparateur-prix-ouaga",
+    "storage_bucket": "comparateur-prix-ouaga.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:839787724693:android:efbe01a772d7d2bce2c09c",
+        "android_client_info": {
+          "package_name": "com.comparateur.prix_ouaga"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB21AL9aHOPf_Cs8O1RBiuK21aZhjC8O30"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
